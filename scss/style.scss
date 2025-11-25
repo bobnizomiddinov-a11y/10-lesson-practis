@@ -1,0 +1,309 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    
+}
+.container{
+    max-width: 100%;
+    header{
+        width: 100%;
+        height: 41px;
+        background-color: #2A254B;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 20px;
+        .header-p{
+            font-family: Display;
+            font-weight: 400;
+            font-style: Regular;
+            font-size: 14px;
+            line-height: 100%;
+            letter-spacing: 0%;
+            color: #FFFFFF;
+
+        }
+    }
+    nav{
+        width: 100%;
+        height: 80px;
+        display: flex;
+        align-items: center;
+        justify-content: space-around;
+        .nav-p{
+            display: flex;
+            gap: 20px;
+            p{
+                font-family: Display;
+                font-weight: 400;
+                font-style: Regular;
+                font-size: 16px;
+                leading-trim: NONE;
+                line-height: 100%;
+                letter-spacing: 0%;
+                color: #726E8D;
+
+            }
+        }
+    }
+    .card-1{
+        width: 100%;
+        height: 758px;
+        display: flex;
+        padding: 50px 50px 50px 50px;
+        gap: 100px;
+        .card-1_img{
+            img{
+                width: 607px;
+                height: 700px;
+            }
+        }
+        .card-1_p{
+            display: flex;
+            flex-direction: column;
+            gap: 50px;
+            h3{
+                font-family:  Display;
+                font-weight: 400;
+                font-style: Regular;
+                font-size: 36px;
+                leading-trim: NONE;
+                line-height: 100%;
+                letter-spacing: 0%;
+                color: #2A254B;
+
+            }
+            .line{
+                width: 518px;
+                border: 1px solid #2A254B;
+                
+            }
+            p{
+                font-family: Satoshi;
+                font-weight: 400;
+                font-style: Regular;
+                font-size: 16px;
+                leading-trim: NONE;
+                line-height: 100%;
+                letter-spacing: 0%;
+                color: #2A254B;
+
+            }
+            span{
+                font-family: Clash Display;
+                font-weight: 400;
+                font-style: Regular;
+                font-size: 16px;
+                leading-trim: NONE;
+                line-height: 100%;
+                letter-spacing: 0%;
+                color: #2A254B;
+
+            }
+            div{
+                display: flex;
+                gap: 30px;
+
+                h3{
+                    font-family: Display;
+                    font-weight: 400;
+                    font-style: Regular;
+                    font-size: 16px;
+                    leading-trim: NONE;
+                    line-height: 100%;
+                    letter-spacing: 0%;
+                    color: #2A254B;
+
+                }
+            }
+           .button{
+            display: flex;
+            gap: 20px;
+             button{
+                width: 143px;
+                height: 56px;
+                background-color: #2A254B;
+                border: 1px solid #2A254B;
+                color: #FFFFFF;
+                font-family: Display;
+                font-weight: 400;
+                font-style: Regular;
+                font-size: 16px;
+                leading-trim: NONE;
+                line-height: 150%;
+                letter-spacing: 0%;
+
+            }
+            div button{
+              
+                width: 178px;
+                height: 56px;
+                background-color: #FFFFFF;
+                border: 1px solid #FFFFFF;
+                color: #2A254B;
+                font-family: Display;
+                font-weight: 400;
+                font-style: Regular;
+                font-size: 16px;
+                leading-trim: NONE;
+                line-height: 150%;
+                letter-spacing: 0%;
+            }
+           }
+        }
+
+    }
+    .card-2{
+        width: 100%;
+        height: 744px;
+        h1{
+            font-family:  Display;
+            font-weight: 400;
+            font-style: Regular;
+            font-size: 32px;
+            leading-trim: NONE;
+            line-height: 140%;
+            letter-spacing: 0%;
+            color: #2A254B;
+            transform: translateY(30px);
+            margin-left: 50px;
+
+        }
+        h3{
+             font-family:  Display;
+            font-weight: 400;
+            font-style: Regular;
+            font-size: 24px;
+            leading-trim: NONE;
+            line-height: 140%;
+            letter-spacing: 0%;
+            color: #2A254B;
+        }
+        .card-2_img{
+            display: flex;
+            gap: 50px;
+            padding: 50px 50px 50px 50px ;
+            .bed{
+                img{
+                    width: 630px;
+                height: 375px;
+                }
+                }
+                div{
+                    img{
+                        width: 305px;
+                    height: 375px;
+                    }
+                }
+                .chair{
+                    img{
+                        width: 305px;
+                        height: 375px;
+                    }
+                }
+            
+        }
+    }
+     .card-3{
+        width: 100%;
+        height: 476px;
+        h3{
+            text-align: center;
+            font-family:  Display;
+            font-weight: 400;
+            font-style: normal;
+            font-size: 24px;
+            line-height: 140%;
+            letter-spacing: 0%;
+            color: #2A254B;
+
+        }
+        .card-3_content{
+            display: flex;
+            justify-content: center;
+            transform: translateY(50px);
+            gap: 100px;
+
+            .card-3_content_box{
+               
+                h2{
+                    font-family:  Display;
+                    font-weight: 400;
+                    font-style: normal;
+                    font-size: 20px;
+                    line-height: 140%;
+                    letter-spacing: 0%;
+                    color: #2A254B;
+
+                }
+                p{
+                    font-family: Display;
+                    font-weight: 400;
+                    font-style: normal;
+                    font-size: 16px;
+                    line-height: 150%;
+                    letter-spacing: 0%;
+                    color: #2A254B;
+
+                }
+            }
+        }
+    }
+    .card-4{
+        width: 100%;
+        height: 750px;
+        display: flex;
+        gap: 100px;
+        .card-4_img{
+            img{
+                 width: 720px;
+                height: 740px;
+            }
+        }
+        .card-4_p{
+            h3{
+                font-family:  Display;
+                font-weight: 400;
+                font-style: Regular;
+                font-size: 32px;
+                leading-trim: NONE;
+                line-height: 100%;
+                letter-spacing: 0%;
+                text-align: center;
+                color: #2A254B;
+                transform: translateY(100px);
+
+            }
+            p{
+                font-family: Satoshi;
+                font-weight: 400;
+                font-style: Regular;
+                font-size: 16px;
+                leading-trim: NONE;
+                line-height: 150%;
+                letter-spacing: 0%;
+                color: #2A254B;
+                transform: translateY(100px);
+
+            }
+            button{
+                width: 200px;
+                height: 56px;
+                transform: translateY(600px);
+                background-color: #2A254B;
+                border: 1px solid #2A254B;
+                color: #FFFFFF;
+                font-family: Display;
+                font-weight: 400;
+                font-style: Regular;
+                font-size: 16px;
+                leading-trim: NONE;
+                line-height: 150%;
+                letter-spacing: 0%;
+
+            }
+            
+        }
+    }
+}
